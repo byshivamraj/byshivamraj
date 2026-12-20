@@ -18,7 +18,7 @@ I build practical software, autonomous AI workflows, and developer tools — foc
 
 ---
 
-### `// Tech Stack`
+### `// Tech Stack { LEARNING }`
 
 <p>
   <img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=38BDF8" alt="Python" />
