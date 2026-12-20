@@ -1,128 +1,80 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 270" width="100%" role="img" aria-label="𝚂𝙷𝙸𝚅𝙰𝙼 𝚁𝙰𝙹 — Coder | Acharya Institute of Technology | B.Tech CSE (AI &amp; ML)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 248" width="100%" role="img" aria-label="Shivam Raj — Software Engineer &amp; AI/ML Student at Acharya Institute of Technology">
   <defs>
     <style>
-      .name-in {
-        animation: fadeSlide 0.8s ease-out both;
+      .fade-1 { animation: rise 0.65s ease-out both; }
+      .fade-2 { animation: rise 0.65s ease-out 0.14s both; }
+      .fade-3 { animation: rise 0.65s ease-out 0.28s both; }
+      .pulse { animation: pulse 2.4s ease-in-out infinite; }
+      .spin-slow { transform-origin: 696px 124px; animation: spin 26s linear infinite; }
+      .spin-rev { transform-origin: 696px 124px; animation: spinRev 18s linear infinite; }
+      .dash-sweep { stroke-dasharray: 90 420; animation: sweep 7s linear infinite; }
+      @keyframes rise {
+        from { opacity: 0; transform: translateY(8px); }
+        to { opacity: 1; transform: translateY(0); }
       }
-      .info-in {
-        animation: fadeSlide 0.8s ease-out 0.25s both;
+      @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
       }
-      @keyframes fadeSlide {
-        0%   { opacity: 0; transform: translateY(10px); }
-        100% { opacity: 1; transform: translateY(0); }
-      }
-      .eye-blink {
-        transform-origin: 682px 124px;
-        animation: blink 4.5s infinite;
-      }
-      @keyframes blink {
-        0%, 92%, 100% { transform: scaleY(1); }
-        96%           { transform: scaleY(0.1); }
-      }
+      @keyframes spin { to { transform: rotate(360deg); } }
+      @keyframes spinRev { to { transform: rotate(-360deg); } }
+      @keyframes sweep { to { stroke-dashoffset: -510; } }
     </style>
-
-    <linearGradient id="bg-night" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#050811" />
-      <stop offset="55%" stop-color="#0A1424" />
-      <stop offset="100%" stop-color="#0B2230" />
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060913" />
+      <stop offset="55%" stop-color="#0B1120" />
+      <stop offset="100%" stop-color="#0F172A" />
     </linearGradient>
-
-    <linearGradient id="neon-cyber" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#00F0FF" />
-      <stop offset="50%" stop-color="#00FF9D" />
-      <stop offset="100%" stop-color="#38BDF8" />
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#818CF8" />
+      <stop offset="100%" stop-color="#A855F7" />
     </linearGradient>
-
-    <clipPath id="scene-clip">
-      <rect x="572" y="24" width="244" height="222" rx="16" />
-    </clipPath>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.55" />
+      <stop offset="50%" stop-color="#334155" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0.55" />
+    </linearGradient>
+    <radialGradient id="glow" cx="82%" cy="50%" r="42%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16" />
+      <stop offset="60%" stop-color="#6366F1" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#060913" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#334155" fill-opacity="0.32" />
+    </pattern>
   </defs>
 
-  
-  <rect x="4" y="4" width="832" height="262" rx="18" fill="url(#bg-night)" stroke="url(#neon-cyber)" stroke-width="2" />
+  <rect x="1" y="1" width="838" height="246" rx="16" fill="url(#bg)" stroke="url(#borderGrad)" stroke-width="1.2" />
+  <rect x="1" y="1" width="838" height="246" rx="16" fill="url(#dots)" />
+  <rect x="1" y="1" width="838" height="246" rx="16" fill="url(#glow)" />
+  <rect x="44" y="1" width="220" height="2" rx="1" fill="url(#accent)" class="dash-sweep" />
 
-  
-  <g>
-    
-    <rect x="36" y="34" width="110" height="28" rx="14" fill="#071D26" stroke="#00FF9D" stroke-width="1.2" />
-    <circle cx="54" cy="48" r="4" fill="#00FF9D" />
-    <text x="68" y="53" fill="#E6FFFA" font-family="&#39;Consolas&#39;, monospace" font-size="13" font-weight="700" letter-spacing="2.5">CODER</text>
-
-    
-    <text class="name-in" x="34" y="132" fill="#F0FDFA" stroke="#00F0FF" stroke-opacity="0.6" stroke-width="1" font-family="&#39;Segoe UI Symbol&#39;, &#39;Cambria Math&#39;, &#39;Consolas&#39;, monospace" font-size="54" font-weight="700" letter-spacing="2">
-      𝚂𝙷𝙸𝚅𝙰𝙼 𝚁𝙰𝙹
-    </text>
-
-    
-    <rect class="info-in" x="36" y="150" width="320" height="3.5" rx="2" fill="url(#neon-cyber)" />
-
-    
-    <text class="info-in" x="36" y="194" fill="#F1F5F9" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="22" font-weight="700">
-      Acharya Institute of Technology
-    </text>
-    <text class="info-in" x="36" y="228" fill="#00FF9D" font-family="&#39;Consolas&#39;, monospace" font-size="17" font-weight="700" letter-spacing="1.8">
-      B.TECH CSE (AI &amp; ML)
-    </text>
+  <!-- Minimal Animated Neural Geometry (Right) -->
+  <g opacity="0.95">
+    <circle cx="696" cy="124" r="82" fill="none" stroke="#1E293B" stroke-width="1" />
+    <circle cx="696" cy="124" r="62" fill="none" stroke="#38BDF8" stroke-opacity="0.28" stroke-width="1.2" stroke-dasharray="14 8" class="spin-slow" />
+    <circle cx="696" cy="124" r="42" fill="none" stroke="#A855F7" stroke-opacity="0.35" stroke-width="1.2" stroke-dasharray="8 6" class="spin-rev" />
+    <polygon points="696,92 724,108 724,140 696,156 668,140 668,108" fill="#0F172A" fill-opacity="0.8" stroke="url(#accent)" stroke-width="1.4" />
+    <text x="696" y="131" text-anchor="middle" fill="#F8FAFC" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="22" font-weight="700" letter-spacing="1">&lt;/&gt;</text>
+    <circle cx="696" cy="42" r="3" fill="#38BDF8" class="pulse" />
+    <circle cx="778" cy="124" r="2.5" fill="#A855F7" />
+    <circle cx="696" cy="206" r="2.5" fill="#818CF8" />
+    <circle cx="614" cy="124" r="3" fill="#38BDF8" class="pulse" />
   </g>
 
-  
-  <g clip-path="url(#scene-clip)">
-    <rect x="572" y="24" width="244" height="222" fill="#1C2742" />
-    
-    <rect x="572" y="24" width="88" height="106" fill="#121E36" />
-    <rect x="582" y="74" width="20" height="56" fill="#1E2F50" />
-    <rect x="612" y="60" width="26" height="70" fill="#1E2F50" />
-    <rect x="618" y="68" width="4" height="4" fill="#7DD3FC" />
-    <rect x="628" y="68" width="4" height="4" fill="#7DD3FC" />
-    
-    <rect x="762" y="34" width="42" height="28" fill="#141E33" stroke="#334B73" stroke-width="2" />
-    <text x="768" y="53" fill="#7DD3FC" font-family="&#39;Consolas&#39;, monospace" font-size="13" font-weight="700">404</text>
-
-    
-    <rect x="572" y="132" width="76" height="62" fill="#0B1320" stroke="#2D3E5E" stroke-width="3" />
-    <rect x="578" y="138" width="64" height="50" fill="#0E2E2B" />
-    <rect x="584" y="150" width="38" height="4" fill="#4ADE80" />
-    <rect x="584" y="160" width="48" height="4" fill="#2DD4BF" />
-    <rect x="584" y="170" width="28" height="4" fill="#4ADE80" />
-
-    
-    <rect x="572" y="198" width="244" height="48" fill="#162036" />
-    
-    <rect x="772" y="196" width="24" height="26" fill="#CBD5E1" stroke="#0B1320" stroke-width="2" />
-    <rect x="776" y="200" width="16" height="5" fill="#5C3A21" />
-
-    
-    <rect x="626" y="174" width="136" height="74" fill="#12151E" />
-    <rect x="638" y="160" width="112" height="20" fill="#181C28" />
-    <text x="642" y="210" fill="#4ADE80" font-family="&#39;Consolas&#39;, monospace" font-size="11" font-weight="700">&lt;/&gt; print("Hi")</text>
-
-    
-    <rect x="652" y="92" width="68" height="68" fill="#FCD5C5" />
-    <rect x="656" y="132" width="7" height="4" fill="#F48FB1" />
-    <rect x="698" y="132" width="7" height="4" fill="#F48FB1" />
-    <rect x="672" y="144" width="9" height="4" fill="#D98B7E" />
-
-    
-    <g class="eye-blink">
-      <rect x="658" y="118" width="14" height="9" fill="#FFFFFF" />
-      <rect x="660" y="120" width="7" height="7" fill="#3B82F6" />
-      <rect x="686" y="118" width="16" height="9" fill="#FFFFFF" />
-      <rect x="688" y="120" width="8" height="7" fill="#3B82F6" />
-    </g>
-
-    
-    <rect x="640" y="64" width="94" height="34" fill="#0B0F1A" />
-    <rect x="634" y="80" width="22" height="38" fill="#0B0F1A" />
-    <rect x="706" y="88" width="22" height="34" fill="#0B0F1A" />
-    <rect x="656" y="56" width="66" height="12" fill="#0B0F1A" />
-
-    
-    <rect x="662" y="52" width="54" height="9" fill="#E0F2FE" />
-    <rect x="710" y="62" width="12" height="38" fill="#BAE6FD" />
-    <rect x="708" y="94" width="40" height="52" fill="#F0F9FF" />
-    <rect x="714" y="88" width="28" height="62" fill="#F0F9FF" />
-    <rect x="734" y="106" width="12" height="32" fill="#93C5FD" />
+  <!-- Left Content -->
+  <g class="fade-1">
+    <rect x="44" y="34" width="214" height="26" rx="13" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.4" stroke-width="1" />
+    <circle cx="60" cy="47" r="3.6" fill="#22C55E" class="pulse" />
+    <text x="72" y="51" fill="#CBD5E1" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" letter-spacing="1.2">AVAILABLE FOR COLLAB</text>
   </g>
 
-  <rect x="572" y="24" width="244" height="222" rx="16" fill="none" stroke="url(#neon-cyber)" stroke-width="2" />
+  <text class="fade-1" x="44" y="114" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="-1">Shivam Raj</text>
+
+  <rect class="fade-2" x="44" y="130" width="128" height="3" rx="1.5" fill="url(#accent)" />
+
+  <text class="fade-2" x="44" y="164" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="600">Developer &#183; AI &amp; Automation Builder</text>
+  <text class="fade-3" x="44" y="191" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500">Acharya Institute of Technology &#183; B.Tech CSE (AI &amp; ML)</text>
+  <text class="fade-3" x="44" y="218" fill="#38BDF8" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" letter-spacing="0.4">while(alive) &#123; code(); build(); ship(); &#125;</text>
 </svg>

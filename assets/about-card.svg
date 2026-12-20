@@ -1,19 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 328" width="100%" role="img" aria-label="More About Shivam Raj">
-  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15.5" font-weight="600" fill="#F8FAFC">
-    <rect x="3" y="4" width="414" height="72" rx="16" fill="#0B1120" stroke="#00FF9D" stroke-width="2.2" />
-    <text x="20" y="34"><tspan fill="#00FF9D" font-weight="700">▸ </tspan>Building web apps, experiments &amp;</text>
-    <text x="34" y="57" fill="#CBD5E1">side projects — learning by shipping.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 188" width="100%" role="img" aria-label="About Shivam Raj — Focus, AI Systems, Core Stack, and Approach">
+  <defs>
+    <linearGradient id="g-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#A855F7" />
+    </linearGradient>
+  </defs>
+  <!-- Card 1 -->
+  <rect x="1" y="1" width="410" height="86" rx="14" fill="#0B1120" stroke="#1E293B" stroke-width="1.2" />
+  <rect x="1" y="1" width="3.5" height="86" rx="2" fill="#38BDF8" />
+  <text x="24" y="30" fill="#38BDF8" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" letter-spacing="1.4">01 / ENGINEERING</text>
+  <text x="24" y="54" fill="#F1F5F9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="600">Shipping real software, tools &amp; systems</text>
+  <text x="24" y="74" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="13">Web apps, desktop automation, and clean UI.</text>
 
-    <rect x="3" y="86" width="414" height="72" rx="16" fill="#0B1120" stroke="#00F0FF" stroke-width="2.2" />
-    <text x="20" y="116"><tspan fill="#00F0FF" font-weight="700">▸ </tspan>Leveraging AI-assisted workflows to</text>
-    <text x="34" y="139" fill="#CBD5E1">turn ideas into working code faster.</text>
+  <!-- Card 2 -->
+  <rect x="429" y="1" width="410" height="86" rx="14" fill="#0B1120" stroke="#1E293B" stroke-width="1.2" />
+  <rect x="429" y="1" width="3.5" height="86" rx="2" fill="#818CF8" />
+  <text x="452" y="30" fill="#818CF8" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" letter-spacing="1.4">02 / AI &amp; AUTOMATION</text>
+  <text x="452" y="54" fill="#F1F5F9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="600">Practical AI agents &amp; developer workflows</text>
+  <text x="452" y="74" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="13">Voice, vision, multi-step tooling &amp; reliability.</text>
 
-    <rect x="3" y="168" width="414" height="72" rx="16" fill="#0B1120" stroke="#A855F7" stroke-width="2.2" />
-    <text x="20" y="198"><tspan fill="#A855F7" font-weight="700">▸ </tspan>Stack I tinker &amp; build with:</text>
-    <text x="34" y="221" fill="#CBD5E1">Python, C, C++, HTML, and JavaScript.</text>
+  <!-- Card 3 -->
+  <rect x="1" y="101" width="410" height="86" rx="14" fill="#0B1120" stroke="#1E293B" stroke-width="1.2" />
+  <rect x="1" y="101" width="3.5" height="86" rx="2" fill="#A855F7" />
+  <text x="24" y="130" fill="#A855F7" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" letter-spacing="1.4">03 / CORE STACK</text>
+  <text x="24" y="154" fill="#F1F5F9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="600">Python &#183; C &#183; C++ &#183; JavaScript &#183; HTML/CSS</text>
+  <text x="24" y="174" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="13">WebGL, REST/WebRTC, Windows UI Automation.</text>
 
-    <rect x="3" y="250" width="414" height="72" rx="16" fill="#0B1120" stroke="#EC4899" stroke-width="2.2" />
-    <text x="20" y="280"><tspan fill="#EC4899" font-weight="700">▸ </tspan>Exploring new tech, clean UI designs &amp;</text>
-    <text x="34" y="303" fill="#CBD5E1">leveling up one commit at a time.</text>
-  </g>
+  <!-- Card 4 -->
+  <rect x="429" y="101" width="410" height="86" rx="14" fill="#0B1120" stroke="#1E293B" stroke-width="1.2" />
+  <rect x="429" y="101" width="3.5" height="86" rx="2" fill="#22C55E" />
+  <text x="452" y="130" fill="#22C55E" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" letter-spacing="1.4">04 / MINDSET</text>
+  <text x="452" y="154" fill="#F1F5F9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="600">Learn fast, test thoroughly, iterate cleanly</text>
+  <text x="452" y="174" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="13">Focused on performance, UX &amp; open-source craft.</text>
 </svg>
