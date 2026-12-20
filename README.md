@@ -36,9 +36,11 @@ I build practical software, autonomous AI workflows, and developer tools — foc
 
 ### `// Latest Build`
 
+<!-- LATEST-BUILD:START -->
 | Project | Highlights | Stack | Links |
 | :--- | :--- | :--- | :--- |
 | **[XOVIX](https://github.com/byshivamraj/XOVIX)** | Autonomous open-source Windows AI assistant with 3-API Genius Council (`Gemini` + `Groq` + `DeepSeek`), verified WhatsApp/Telegram/Discord messaging & voice notes, direct YouTube autoplay, `44.1 kHz` FFT mic clarity, 3D Core UI, hand gestures, auto-updater & PIN-protected WebRTC phone remote. | `Python` `AI Agents` `UI Automation` `WebRTC` `MediaPipe` | [Repository](https://github.com/byshivamraj/XOVIX) |
+<!-- LATEST-BUILD:END -->
 
 ### `// Older & Archive Builds`
 
