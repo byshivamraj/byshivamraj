@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 226" width="680" role="img" aria-label="Shivam Raj — Software Developer &amp; AI/ML Builder">
+  <defs>
+    <linearGradient id="topLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#818CF8" />
+      <stop offset="100%" stop-color="#34D399" />
+    </linearGradient>
+  </defs>
+
+  <!-- Window Frame -->
+  <rect x="1" y="1" width="678" height="224" rx="12" fill="#0D1117" stroke="#30363D" stroke-width="1.4" />
+  <rect x="1" y="1" width="678" height="36" rx="12" fill="#161B22" />
+  <rect x="1" y="25" width="678" height="12" fill="#161B22" />
+  <line x1="1" y1="37" x2="679" y2="37" stroke="#30363D" stroke-width="1" />
+  <rect x="1" y="1" width="678" height="2.4" rx="1.2" fill="url(#topLine)" />
+
+  <!-- Window Controls + Active File Tab -->
+  <circle cx="24" cy="19" r="5.5" fill="#FF5F56" />
+  <circle cx="42" cy="19" r="5.5" fill="#FFBD2E" />
+  <circle cx="60" cy="19" r="5.5" fill="#27C93F" />
+  <rect x="84" y="8" width="144" height="29" rx="6" fill="#0D1117" stroke="#30363D" stroke-width="1" />
+  <rect x="84" y="34" width="144" height="4" fill="#0D1117" />
+  <text x="156" y="26" text-anchor="middle" fill="#E6EDF3" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="600">shivam_raj.py</text>
+  <text x="658" y="24" text-anchor="end" fill="#7D8590" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="600">UTF-8  &#183;  Python 3.12</text>
+
+  <!-- Line Numbers -->
+  <g fill="#484F58" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15.5" text-anchor="end">
+    <text x="42" y="72">01</text>
+    <text x="42" y="99">02</text>
+    <text x="42" y="126">03</text>
+    <text x="42" y="153">04</text>
+    <text x="42" y="180">05</text>
+    <text x="42" y="207">06</text>
+  </g>
+  <line x1="56" y1="50" x2="56" y2="214" stroke="#21262D" stroke-width="1" />
+
+  <!-- Syntax-Highlighted Profile Definition -->
+  <g font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15.5" font-weight="500">
+    <text x="72" y="72"><tspan fill="#FF7B72">class</tspan> <tspan fill="#38BDF8" font-weight="700">ShivamRaj</tspan><tspan fill="#E6EDF3">:</tspan></text>
+    <text x="72" y="99"><tspan fill="#79C0FF">    role</tspan>    <tspan fill="#E6EDF3">=</tspan> <tspan fill="#A5D6FF">"Software Developer &amp; AI/ML Builder"</tspan></text>
+    <text x="72" y="126"><tspan fill="#79C0FF">    college</tspan> <tspan fill="#E6EDF3">=</tspan> <tspan fill="#A5D6FF">"Acharya Institute of Technology"</tspan></text>
+    <text x="72" y="153"><tspan fill="#79C0FF">    degree</tspan>  <tspan fill="#E6EDF3">=</tspan> <tspan fill="#A5D6FF">"B.Tech CSE (AI &amp; ML)"</tspan></text>
+    <text x="72" y="180"><tspan fill="#79C0FF">    stack</tspan>   <tspan fill="#E6EDF3">=</tspan> <tspan fill="#E6EDF3">[</tspan><tspan fill="#7EE787">"Python"</tspan><tspan fill="#E6EDF3">, </tspan><tspan fill="#7EE787">"C"</tspan><tspan fill="#E6EDF3">, </tspan><tspan fill="#7EE787">"C++"</tspan><tspan fill="#E6EDF3">, </tspan><tspan fill="#7EE787">"JS"</tspan><tspan fill="#E6EDF3">, </tspan><tspan fill="#7EE787">"HTML"</tspan><tspan fill="#E6EDF3">]</tspan></text>
+    <text x="72" y="207"><tspan fill="#79C0FF">    status</tspan>  <tspan fill="#E6EDF3">=</tspan> <tspan fill="#FFA657">"Open to collaborate &amp; ship real tools"</tspan></text>
+  </g>
+</svg>
