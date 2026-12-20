@@ -1,6 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 172 44" width="172" role="img" aria-label="LinkedIn">
-  <rect x="1" y="1" width="170" height="42" rx="11" fill="#0B1120" stroke="#1E293B" stroke-width="1.2" />
-  <rect x="1" y="1" width="3" height="42" rx="1.5" fill="#60A5FA" fill-opacity="0.85" />
-  <g transform="translate(22, 14)"><path d="M13.6 1H2.4C1.6 1 1 1.6 1 2.4v11.2c0 .8.6 1.4 1.4 1.4h11.2c.8 0 1.4-.6 1.4-1.4V2.4c0-.8-.6-1.4-1.4-1.4zM5.2 12.6H3.3V6.5h1.9v6.1zM4.2 5.6a1.1 1.1 0 110-2.2 1.1 1.1 0 010 2.2zm8.5 7h-1.9V9.5c0-.7 0-1.7-1-1.7s-1.2.8-1.2 1.6v3.2H6.7V6.5h1.8v.8h.1c.3-.5.9-1 1.8-1 2 0 2.3 1.3 2.3 3v3.3z" fill="#60A5FA"/></g>
-  <text x="48" y="27" fill="#F1F5F9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" letter-spacing="0.2">LinkedIn</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 184 48" width="184" role="img" aria-label="LinkedIn">
+  <defs>
+    <style>
+      .dsh { animation: dsh 6.5s ease-in-out 0.35s infinite; }
+      .darr { animation: darr 2.2s ease-in-out 0.35s infinite; }
+      @keyframes dsh {
+        0% { transform: translateX(-60px) skewX(-20deg); opacity: 0; }
+        20% { opacity: 0.16; }
+        45% { transform: translateX(240px) skewX(-20deg); opacity: 0.16; }
+        50%,100% { transform: translateX(240px) skewX(-20deg); opacity: 0; }
+      }
+      @keyframes darr { 0%,100% { transform: translateX(0); opacity: 0.65; } 50% { transform: translateX(2.5px); opacity: 1; } }
+    </style>
+    <linearGradient id="dg_linkedin" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#60A5FA" /><stop offset="100%" stop-color="#6366F1" />
+    </linearGradient>
+    <linearGradient id="dg_linkedin_bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#111936" /><stop offset="100%" stop-color="#090D1C" />
+    </linearGradient>
+    <clipPath id="dc_linkedin"><rect x="1.5" y="1.5" width="181" height="45" rx="13" /></clipPath>
+  </defs>
+  <g clip-path="url(#dc_linkedin)">
+    <rect x="0" y="0" width="184" height="48" fill="url(#dg_linkedin_bg)" />
+    <rect x="0" y="0" width="4.5" height="48" fill="url(#dg_linkedin)" />
+    <rect x="0" y="0" width="42" height="48" fill="#FFFFFF" class="dsh" />
+  </g>
+  <rect x="1.5" y="1.5" width="181" height="45" rx="13" fill="none" stroke="url(#dg_linkedin)" stroke-opacity="0.58" stroke-width="1.25" />
+  <g transform="translate(22, 16)"><path d="M13.6 1H2.4C1.6 1 1 1.6 1 2.4v11.2c0 .8.6 1.4 1.4 1.4h11.2c.8 0 1.4-.6 1.4-1.4V2.4c0-.8-.6-1.4-1.4-1.4zM5.2 12.6H3.3V6.5h1.9v6.1zM4.2 5.6a1.1 1.1 0 110-2.2 1.1 1.1 0 010 2.2zm8.5 7h-1.9V9.5c0-.7 0-1.7-1-1.7s-1.2.8-1.2 1.6v3.2H6.7V6.5h1.8v.8h.1c.3-.5.9-1 1.8-1 2 0 2.3 1.3 2.3 3v3.3z" fill="#60A5FA"/></g>
+  <text x="50" y="29" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="650" letter-spacing="0.2">LinkedIn</text>
+  <text x="166" y="29" text-anchor="end" fill="#60A5FA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" class="darr">&#8594;</text>
 </svg>

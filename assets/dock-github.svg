@@ -1,6 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 172 44" width="172" role="img" aria-label="GitHub">
-  <rect x="1" y="1" width="170" height="42" rx="11" fill="#0B1120" stroke="#1E293B" stroke-width="1.2" />
-  <rect x="1" y="1" width="3" height="42" rx="1.5" fill="#38BDF8" fill-opacity="0.85" />
-  <g transform="translate(22, 14)"><path d="M8 0C3.58 0 0 3.58 0 8a8 8 0 005.47 7.59c.4.07.55-.17.55-.38v-1.33c-2.22.48-2.69-1.07-2.69-1.07-.36-.92-.89-1.17-.89-1.17-.73-.5.05-.49.05-.49.81.06 1.23.83 1.23.83.72 1.23 1.88.87 2.34.67.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.22 2.2.82a7.6 7.6 0 014 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0016 8c0-4.42-3.58-8-8-8z" fill="#38BDF8"/></g>
-  <text x="48" y="27" fill="#F1F5F9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" letter-spacing="0.2">GitHub</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 184 48" width="184" role="img" aria-label="GitHub">
+  <defs>
+    <style>
+      .dsh { animation: dsh 6.5s ease-in-out 0.00s infinite; }
+      .darr { animation: darr 2.2s ease-in-out 0.00s infinite; }
+      @keyframes dsh {
+        0% { transform: translateX(-60px) skewX(-20deg); opacity: 0; }
+        20% { opacity: 0.16; }
+        45% { transform: translateX(240px) skewX(-20deg); opacity: 0.16; }
+        50%,100% { transform: translateX(240px) skewX(-20deg); opacity: 0; }
+      }
+      @keyframes darr { 0%,100% { transform: translateX(0); opacity: 0.65; } 50% { transform: translateX(2.5px); opacity: 1; } }
+    </style>
+    <linearGradient id="dg_github" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00E5FF" /><stop offset="100%" stop-color="#3B82F6" />
+    </linearGradient>
+    <linearGradient id="dg_github_bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#111936" /><stop offset="100%" stop-color="#090D1C" />
+    </linearGradient>
+    <clipPath id="dc_github"><rect x="1.5" y="1.5" width="181" height="45" rx="13" /></clipPath>
+  </defs>
+  <g clip-path="url(#dc_github)">
+    <rect x="0" y="0" width="184" height="48" fill="url(#dg_github_bg)" />
+    <rect x="0" y="0" width="4.5" height="48" fill="url(#dg_github)" />
+    <rect x="0" y="0" width="42" height="48" fill="#FFFFFF" class="dsh" />
+  </g>
+  <rect x="1.5" y="1.5" width="181" height="45" rx="13" fill="none" stroke="url(#dg_github)" stroke-opacity="0.58" stroke-width="1.25" />
+  <g transform="translate(22, 16)"><path d="M8 0C3.58 0 0 3.58 0 8a8 8 0 005.47 7.59c.4.07.55-.17.55-.38v-1.33c-2.22.48-2.69-1.07-2.69-1.07-.36-.92-.89-1.17-.89-1.17-.73-.5.05-.49.05-.49.81.06 1.23.83 1.23.83.72 1.23 1.88.87 2.34.67.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.22 2.2.82a7.6 7.6 0 014 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0016 8c0-4.42-3.58-8-8-8z" fill="#00E5FF"/></g>
+  <text x="50" y="29" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="650" letter-spacing="0.2">GitHub</text>
+  <text x="166" y="29" text-anchor="end" fill="#00E5FF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" class="darr">&#8594;</text>
 </svg>
