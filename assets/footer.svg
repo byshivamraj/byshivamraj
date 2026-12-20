@@ -1,27 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 66" width="100%" role="img" aria-label="Shivam Raj Footer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 60" width="680" role="img" aria-label="Shivam Raj Footer">
   <defs>
-    <style>
-      .fp { animation: fp 2.4s ease-in-out infinite; }
-      @keyframes fp { 0%,100% { opacity: 1; } 50% { opacity: 0.3; } }
-    </style>
-    <linearGradient id="fgrad" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="fg" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#050816" stop-opacity="0" />
-      <stop offset="28%" stop-color="#00E5FF" stop-opacity="0.88" />
-      <stop offset="50%" stop-color="#8B5CF6" stop-opacity="0.92" />
-      <stop offset="72%" stop-color="#EC4899" stop-opacity="0.88" />
+      <stop offset="28%" stop-color="#00E5FF" stop-opacity="0.9" />
+      <stop offset="50%" stop-color="#8B5CF6" stop-opacity="0.95" />
+      <stop offset="72%" stop-color="#EC4899" stop-opacity="0.9" />
       <stop offset="100%" stop-color="#050816" stop-opacity="0" />
     </linearGradient>
-    <linearGradient id="ftxt" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="ft" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#38BDF8" /><stop offset="50%" stop-color="#C4B5FD" /><stop offset="100%" stop-color="#F9A8D4" />
     </linearGradient>
   </defs>
-  <rect x="60" y="10" width="740" height="1.6" rx="1" fill="url(#fgrad)" />
-  <circle cx="430" cy="11" r="3.2" fill="#00E5FF" class="fp" />
-  <text x="430" y="42" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" letter-spacing="1.6">
-    <tspan fill="url(#ftxt)">SHIVAM RAJ</tspan>
+  <rect x="30" y="10" width="580" height="2" rx="1" fill="url(#fg)" />
+  <circle cx="320" cy="11" r="3.4" fill="#00E5FF" />
+  <text x="320" y="42" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="13.5" font-weight="700" letter-spacing="1.2">
+    <tspan fill="url(#ft)">SHIVAM RAJ</tspan>
     <tspan fill="#475569">  //  </tspan>
-    <tspan fill="#94A3B8">CSE (AI &amp; ML) &#183; AIT</tspan>
-    <tspan fill="#475569">  //  </tspan>
-    <tspan fill="#E2E8F0">THANKS FOR VISITING</tspan>
+    <tspan fill="#CBD5E1">CSE (AI &amp; ML) &#183; AIT</tspan>
   </text>
 </svg>

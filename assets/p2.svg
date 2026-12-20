@@ -1,34 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 416 186" width="416" role="img" aria-label="Archive Build — Kernel Core Security Auditing Suite">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 334 172" width="334" role="img" aria-label="Archive Build — Kernel Core">
   <defs>
     <style>
-      .kscan { animation: kscan 3.2s ease-in-out infinite; }
-      .kp { animation: kp 2.2s ease-in-out infinite; }
-      @keyframes kscan { 0%,100% { transform: translateY(0); opacity: 0.25; } 50% { transform: translateY(48px); opacity: 0.9; } }
-      @keyframes kp { 0%,100% { opacity: 1; } 50% { opacity: 0.32; } }
+      .ks { animation: ks 3.4s ease-in-out infinite; }
+      @keyframes ks { 0%,100% { transform: translateY(0px); } 50% { transform: translateY(34px); } }
     </style>
-    <linearGradient id="kbg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#141542" /><stop offset="100%" stop-color="#090D1C" />
-    </linearGradient>
-    <linearGradient id="kbar" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#6366F1" /><stop offset="100%" stop-color="#EC4899" />
-    </linearGradient>
+    <linearGradient id="kbg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#17174A" /><stop offset="100%" stop-color="#090D1D" /></linearGradient>
+    <linearGradient id="kbar" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#6366F1" /><stop offset="100%" stop-color="#EC4899" /></linearGradient>
   </defs>
-  <rect x="2" y="2" width="412" height="182" rx="16" fill="url(#kbg)" stroke="url(#kbar)" stroke-opacity="0.6" stroke-width="1.3" />
-  <rect x="2" y="2" width="412" height="3" rx="1.5" fill="url(#kbar)" />
-  <g transform="translate(340,56)">
-    <rect x="0" y="0" width="52" height="54" rx="10" fill="#0F172A" stroke="#818CF8" stroke-opacity="0.5" stroke-width="1.1" />
-    <path d="M26 10 L40 16 V28 C40 37 33 43 26 46 C19 43 12 37 12 28 V16 Z" fill="#1E1B4B" stroke="#A5B4FC" stroke-width="1.3" />
-    <line x1="6" y1="3" x2="46" y2="3" stroke="#EC4899" stroke-width="1.6" class="kscan" />
+  <rect x="1.5" y="1.5" width="331" height="169" rx="15" fill="url(#kbg)" stroke="url(#kbar)" stroke-opacity="0.65" stroke-width="1.5" />
+  <rect x="18" y="1.5" width="298" height="3" rx="1.5" fill="url(#kbar)" />
+  <g transform="translate(274,48)">
+    <rect x="0" y="0" width="42" height="44" rx="9" fill="#0F172A" stroke="#818CF8" stroke-opacity="0.55" />
+    <path d="M21 8 L33 13 V23 C33 30 27 35 21 37 C15 35 9 30 9 23 V13 Z" fill="#1E1B4B" stroke="#A5B4FC" stroke-width="1.3" />
+    <line x1="5" y1="5" x2="37" y2="5" stroke="#EC4899" stroke-width="1.8" class="ks" />
   </g>
-  <circle cx="28" cy="30" r="3.4" fill="#818CF8" class="kp" />
-  <text x="40" y="34" fill="#A5B4FC" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" letter-spacing="1.4">ARCHIVE &#183; SECURITY</text>
-  <text x="24" y="70" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="24" font-weight="800">Kernel Core</text>
-  <text x="24" y="98" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="13">8-tool local-first SAST/DAST security audit suite</text>
-  <text x="24" y="118" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12.5">with AST-validated auto-remediation for code.</text>
-  <g font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="600">
-    <rect x="24" y="142" width="76" height="22" rx="11" fill="#0F172A" stroke="#6366F1" stroke-opacity="0.5" /><text x="62" y="157" text-anchor="middle" fill="#A5B4FC">SAST/DAST</text>
-    <rect x="108" y="142" width="46" height="22" rx="11" fill="#0F172A" stroke="#EC4899" stroke-opacity="0.5" /><text x="131" y="157" text-anchor="middle" fill="#F9A8D4">AST</text>
-    <rect x="162" y="142" width="72" height="22" rx="11" fill="#0F172A" stroke="#8B5CF6" stroke-opacity="0.5" /><text x="198" y="157" text-anchor="middle" fill="#DDD6FE">Security</text>
-  </g>
-  <text x="392" y="157" text-anchor="end" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700">Live Demo &#8599;</text>
+  <circle cx="24" cy="28" r="3.6" fill="#818CF8" />
+  <text x="36" y="33" fill="#A5B4FC" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" letter-spacing="1.1">ARCHIVE &#183; SECURITY</text>
+  <text x="20" y="69" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="24" font-weight="800">Kernel Core</text>
+  <text x="20" y="97" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="14">8-tool SAST/DAST audit suite</text>
+  <text x="20" y="117" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="13.5">with AST auto-remediation.</text>
+  <rect x="20" y="133" width="84" height="25" rx="12.5" fill="#0F172A" stroke="#6366F1" stroke-opacity="0.55" />
+  <text x="62" y="150" text-anchor="middle" fill="#A5B4FC" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700">SAST/DAST</text>
+  <text x="314" y="151" text-anchor="end" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">Live Demo &#8599;</text>
 </svg>
